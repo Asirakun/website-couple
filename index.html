@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Love Story ❤️</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- ========== PRELOADER ========== -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-hearts">
+                <div class="pl-heart pl-heart-1"><i class="fas fa-heart"></i></div>
+                <div class="pl-heart pl-heart-2"><i class="fas fa-heart"></i></div>
+                <div class="pl-heart pl-heart-3"><i class="fas fa-heart"></i></div>
+            </div>
+            <p class="preloader-names">Alif <span class="pl-amp">❤</span> Umeko</p>
+            <div class="preloader-bar">
+                <div class="preloader-fill" id="preloaderFill"></div>
+            </div>
+            <p class="preloader-text">Loading our love story...</p>
+        </div>
+    </div>
+
+    <!-- ========== FLOATING PARTICLES CANVAS ========== -->
+    <canvas id="particleCanvas"></canvas>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="heart-icon">❤️</span>
+                <span>Our Story</span>
+            </a>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About Us</a></li>
+                <li><a href="#journey" class="nav-link">Our Journey</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#memories" class="nav-link">Memories</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-decorations">
+            <span class="deco deco-1" data-parallax data-parallax-speed="1.2" data-aos="fade-down"
+                data-aos-delay="100">💕</span>
+            <span class="deco deco-2" data-parallax data-parallax-speed="1.5" data-aos="fade-down"
+                data-aos-delay="300">✨</span>
+            <span class="deco deco-3" data-parallax data-parallax-speed="1.1" data-aos="fade-up"
+                data-aos-delay="500">💖</span>
+            <span class="deco deco-4" data-parallax data-parallax-speed="1.3" data-aos="fade-up"
+                data-aos-delay="700">🌸</span>
+            <span class="deco deco-5" data-parallax data-parallax-speed="1.4" data-aos="fade-down"
+                data-aos-delay="900">💗</span>
+            <div class="deco-circle circle-1" data-parallax data-parallax-speed="0.7" data-aos="zoom-in"
+                data-aos-delay="400"></div>
+            <div class="deco-circle circle-2" data-parallax data-parallax-speed="0.9" data-aos="zoom-in"
+                data-aos-delay="600"></div>
+            <div class="deco-circle circle-3" data-parallax data-parallax-speed="1.1" data-aos="zoom-in"
+                data-aos-delay="800"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content" data-aos="fade-right" data-aos-delay="200">
+                <p class="hero-subtitle">Our Love Story</p>
+                <h1 class="hero-title">Every moment <span class="highlight">with you</span> is pure happiness.</h1>
+                <div class="couple-names">
+                    <span class="name">Alif Siky Ridhofa</span>
+                    <span class="heart-divider">❤️</span>
+                    <span class="name">Sadina Umeko</span>
+                </div>
+                <p class="hero-date">Together Since: January 27, 2025</p>
+                <div class="love-counter">
+                    <div class="counter-item">
+                        <span class="counter-number" id="days">0</span>
+                        <span class="counter-label">Days</span>
+                    </div>
+                    <div class="counter-item">
+                        <span class="counter-number" id="hours">0</span>
+                        <span class="counter-label">Hours</span>
+                    </div>
+                    <div class="counter-item">
+                        <span class="counter-number" id="minutes">0</span>
+                        <span class="counter-label">Minutes</span>
+                    </div>
+                    <div class="counter-item">
+                        <span class="counter-number" id="seconds">0</span>
+                        <span class="counter-label">Seconds</span>
+                    </div>
+                </div>
+                <a href="#about" class="hero-btn">See Our Story <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="hero-photo-wrapper" data-aos="fade-left" data-aos-delay="400">
+                <div class="photo-decorations">
+                    <div class="photo-card card-1" data-aos="zoom-in" data-aos-delay="600">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="photo-card card-2" data-aos="zoom-in" data-aos-delay="800">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="photo-card card-3" data-aos="zoom-in" data-aos-delay="1000">
+                        <span>💑</span>
+                    </div>
+                </div>
+                <div class="hero-photo" data-aos="zoom-in" data-aos-delay="1200">
+                    <img src="images/couple-hero.png" alt="Our Photo"
+                        onerror="this.src='https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=600&h=700&fit=crop'">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator" data-aos="fade-up" data-aos-delay="1400">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Introduction</span>
+                <h2 class="section-title">About Us</h2>
+                <div class="title-decoration">
+                    <span></span>
+                    <i class="fas fa-heart"></i>
+                    <span></span>
+                </div>
+            </div>
+            <div class="about-content">
+                <div class="about-card" data-aos="fade-right">
+                    <div class="about-image">
+                        <img src="images/him.jpg" alt="Him"
+                            onerror="this.src='https://via.placeholder.com/300x400/e91e63/ffffff?text=Him'">
+                        <div class="image-frame"></div>
+                    </div>
+                    <div class="about-info">
+                        <h3>Alif Siky Ridhofa</h3>
+                        <p class="about-role">The One Who Always Makes Me Smile</p>
+                        <p class="about-bio">Kind-hearted, friendly, Umeko's baby, super clingy</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-heart">
+                    <div class="heart-animation">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                </div>
+                <div class="about-card" data-aos="fade-left">
+                    <div class="about-image">
+                        <img src="images/her.jpg" alt="Her"
+                            onerror="this.src='https://via.placeholder.com/300x400/9c27b0/ffffff?text=Her'">
+                        <div class="image-frame"></div>
+                    </div>
+                    <div class="about-info">
+                        <h3>Sadina Umeko</h3>
+                        <p class="about-role">The One Who Completes My Heart</p>
+                        <p class="about-bio">Beautiful, sweet, adorable, loves Alif Siky Ridhofa so much</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="love-quote">
+                <i class="fas fa-quote-left"></i>
+                <p>"Love isn't about how long we've been together, but how precious every moment we share truly is."</p>
+                <i class="fas fa-quote-right"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Journey Section -->
+    <section id="journey" class="journey">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Our Path Together</span>
+                <h2 class="section-title">Our Journey</h2>
+                <div class="title-decoration">
+                    <span></span>
+                    <i class="fas fa-heart"></i>
+                    <span></span>
+                </div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">August 14, 2024</span>
+                        <h3>First Meeting</h3>
+                        <p>The moment we first met — where it happened, how it felt, and the spark that started it all.
+                        </p>
+                        <img src="images/journey1.jpg" alt="First Meet"
+                            onerror="this.src='https://via.placeholder.com/400x250/ff6b6b/ffffff?text=First+Meet'">
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="timeline-icon">
+                        <i class="fas fa-coffee"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">January 27, 2025</span>
+                        <h3>First Date</h3>
+                        <p>Our very first date — the places we visited and the unforgettable memories we made together.
+                        </p>
+                        <img src="images/journey2.jpg" alt="First Date"
+                            onerror="this.src='https://via.placeholder.com/400x250/4ecdc4/ffffff?text=First+Date'">
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="timeline-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">January 27, 2025</span>
+                        <h3>Officially Together</h3>
+                        <p>The special moment when we decided to take our relationship to the next level.</p>
+                        <img src="images/journey3.jpg" alt="Official"
+                            onerror="this.src='https://via.placeholder.com/400x250/a55eea/ffffff?text=Official'">
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="timeline-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2025</span>
+                        <h3>First Vacation</h3>
+                        <p>Our first trip together — filled with adventures and beautiful memories.</p>
+                        <img src="images/journey4.jpg" alt="First Trip"
+                            onerror="this.src='https://via.placeholder.com/400x250/f7b731/ffffff?text=First+Trip'">
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="timeline-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Present</span>
+                        <h3>Still Together</h3>
+                        <p>And our journey continues, with many more stories yet to be written together.
+                        </p>
+                        <img src="images/journey5.jpg" alt="Still Together"
+                            onerror="this.src='https://via.placeholder.com/400x250/eb3b5a/ffffff?text=Still+Together'">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Precious Moments</span>
+                <h2 class="section-title">Photo Gallery</h2>
+                <div class="title-decoration">
+                    <span></span>
+                    <i class="fas fa-heart"></i>
+                    <span></span>
+                </div>
+            </div>
+            <div class="gallery-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="romantic">Romantic</button>
+                <button class="filter-btn" data-filter="travel">Travel</button>
+                <button class="filter-btn" data-filter="daily">Daily Life</button>
+            </div>
+
+            <!-- Card stack wrapper -->
+            <div class="card-deck-wrapper">
+                <div class="card-deck" id="cardDeck">
+                    <!-- cards injected by JS -->
+                </div>
+                <div class="deck-controls">
+                    <button class="deck-btn deck-prev" id="deckPrev" title="Previous">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="deck-counter">
+                        <span id="deckCurrent">1</span>
+                        <span class="deck-sep">/</span>
+                        <span id="deckTotal">8</span>
+                    </div>
+                    <button class="deck-btn deck-next" id="deckNext" title="Next">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+                <p class="deck-hint"><i class="fas fa-hand-point-up"></i> Click a card or use the buttons to see the
+                    next photo</p>
+            </div>
+
+            <!-- Hidden source items (used by JS to build the deck) -->
+            <div class="gallery-source" style="display:none;">
+                <div class="gallery-item romantic" data-label="Romantic Moment" data-icon="fas fa-heart">
+                    <img src="images/gallery1.jpg" alt="Gallery 1"
+                        onerror="this.src='https://via.placeholder.com/480x560/ff6b6b/ffffff?text=Photo+1'">
+                </div>
+                <div class="gallery-item travel" data-label="Travelling" data-icon="fas fa-plane">
+                    <img src="images/gallery2.jpg" alt="Gallery 2"
+                        onerror="this.src='https://via.placeholder.com/480x560/4ecdc4/ffffff?text=Photo+2'">
+                </div>
+                <div class="gallery-item daily" data-label="Daily Life" data-icon="fas fa-coffee">
+                    <img src="images/gallery3.jpg" alt="Gallery 3"
+                        onerror="this.src='https://via.placeholder.com/480x560/a55eea/ffffff?text=Photo+3'">
+                </div>
+                <div class="gallery-item romantic" data-label="Romantic Moment" data-icon="fas fa-heart">
+                    <img src="images/gallery4.jpg" alt="Gallery 4"
+                        onerror="this.src='https://via.placeholder.com/480x560/f7b731/ffffff?text=Photo+4'">
+                </div>
+                <div class="gallery-item travel" data-label="Travelling" data-icon="fas fa-plane">
+                    <img src="images/gallery5.jpg" alt="Gallery 5"
+                        onerror="this.src='https://via.placeholder.com/480x560/eb3b5a/ffffff?text=Photo+5'">
+                </div>
+                <div class="gallery-item daily" data-label="Daily Life" data-icon="fas fa-coffee">
+                    <img src="images/gallery6.jpg" alt="Gallery 6"
+                        onerror="this.src='https://via.placeholder.com/480x560/20bf6b/ffffff?text=Photo+6'">
+                </div>
+                <div class="gallery-item romantic" data-label="Romantic Moment" data-icon="fas fa-heart">
+                    <img src="images/gallery7.jpg" alt="Gallery 7"
+                        onerror="this.src='https://via.placeholder.com/480x560/fd79a8/ffffff?text=Photo+7'">
+                </div>
+                <div class="gallery-item travel" data-label="Travelling" data-icon="fas fa-plane">
+                    <img src="images/gallery8.jpg" alt="Gallery 8"
+                        onerror="this.src='https://via.placeholder.com/480x560/00cec9/ffffff?text=Photo+8'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Memories Section -->
+    <section id="memories" class="memories">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Cherished Memories</span>
+                <h2 class="section-title">Sweet Memories</h2>
+                <div class="title-decoration">
+                    <span></span>
+                    <i class="fas fa-heart"></i>
+                    <span></span>
+                </div>
+            </div>
+            <div class="memories-slider">
+                <div class="memory-card" data-aos="fade-up">
+                    <div class="memory-icon">
+                        <i class="fas fa-birthday-cake"></i>
+                    </div>
+                    <h3>First Birthday Together</h3>
+                    <p>Celebrating our first birthday together with sweet surprises we'll never forget.</p>
+                </div>
+                <div class="memory-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="memory-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Romantic Dinner</h3>
+                    <p>A romantic dinner at our favorite restaurant with a warm and loving atmosphere.</p>
+                </div>
+                <div class="memory-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="memory-icon">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <h3>Movie Date</h3>
+                    <p>Watching our favorite movies together, sharing popcorn and happy moments.</p>
+                </div>
+                <div class="memory-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="memory-icon">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3>Hiking Together</h3>
+                    <p>Conquering mountains together, watching the sunrise from the summit hand in hand.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Letter Section -->
+    <section class="love-letter">
+        <div class="container">
+            <div class="letter-content" data-aos="fade-up">
+                <div class="letter-header">
+                    <i class="fas fa-envelope-open-text"></i>
+                    <h2>Love Letter</h2>
+                </div>
+                <div class="letter-body">
+                    <p>To my dearest,</p>
+                    <p>Thank you for being part of my life. Every day with you is an extraordinary blessing. You are the
+                        reason behind my smile, my strength when I'm weak, and my irreplaceable happiness.</p>
+                    <p>I don't know what the future holds, but one thing is certain — I want to spend every moment of it
+                        with you. We'll keep writing our love story, one page at a time.</p>
+                    <p>Forever yours,<br><span class="signature">❤️</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-hearts">
+                <span>❤️</span>
+                <span>💕</span>
+                <span>💖</span>
+            </div>
+            <p class="footer-text">Made with <i class="fas fa-heart"></i> for us</p>
+            <p class="footer-names">Alif Siky Ridhofa & Sadina Umeko</p>
+            <p class="footer-year">Forever Together Since 2025</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close">&times;</button>
+        <img src="" alt="Lightbox Image" class="lightbox-image">
+    </div>
+
+    <!-- Premium Music Player -->
+    <div class="music-player-premium" id="musicPlayer">
+        <div class="mp-album-art">
+            <div class="mp-album-inner">
+                <i class="fas fa-music"></i>
+            </div>
+            <div class="mp-vinyl"></div>
+        </div>
+        <div class="mp-info">
+            <p class="mp-title">Our Love Song</p>
+            <p class="mp-artist">Alif ❤ Umeko</p>
+            <div class="mp-progress-wrap" id="mpProgressWrap">
+                <div class="mp-progress-bar">
+                    <div class="mp-progress-fill" id="mpFill"></div>
+                    <div class="mp-thumb" id="mpThumb"></div>
+                </div>
+            </div>
+            <div class="mp-time">
+                <span id="mpCurrent">0:00</span>
+                <span id="mpDuration">0:00</span>
+            </div>
+        </div>
+        <div class="mp-controls">
+            <button class="mp-btn mp-play" id="musicBtn" title="Play/Pause">
+                <i class="fas fa-play" id="mpPlayIcon"></i>
+            </button>
+            <button class="mp-btn mp-mute" id="mpMute" title="Mute">
+                <i class="fas fa-volume-up" id="mpVolIcon"></i>
+            </button>
+        </div>
+        <button class="mp-toggle" id="mpToggle" title="Toggle Player">
+            <i class="fas fa-chevron-up" id="mpChevron"></i>
+        </button>
+        <audio id="bgMusic" loop>
+            <source src="music/love-song.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
